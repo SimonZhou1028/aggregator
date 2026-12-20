@@ -544,7 +544,7 @@ if __name__ == "__main__":
         "--pages",
         type=int,
         required=False,
-        default=sys.maxsize,
+        default=30,
         help="max page number when crawling telegram",
     )
 
